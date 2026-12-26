@@ -10,63 +10,46 @@
  */
 class Solution {
     public ListNode sortList(ListNode head) {
-        if (head == null || head.next == null)
+         if (head == null || head.next == null)
             return head;
 
-        int n = 0;
-        ListNode p = head;
+        ListNode slow = head;
+        ListNode fast = head.next;
 
-        while (p != null) {
-            n++;
-            p = p.next;
+        while (fast != null && fast.next != null) {
+            slow = slow.next;
+            fast = fast.next.next;
         }
 
-        ListNode dummy = new ListNode(0, head);
+        ListNode mid = slow.next;
+        slow.next = null;
 
-        for (int size = 1; size < n; size *= 2) {
-            ListNode prev = dummy;
-            ListNode curr = dummy.next;
+        ListNode left = sortList(head);
+        ListNode right = sortList(mid);
 
-            while (curr != null) {
-                ListNode left = curr;
-                ListNode right = split(left, size);
-                curr = split(right, size);
-                prev = merge(left, right, prev);
-            }
-        }
-
-        return dummy.next;
+        return merge(left, right);
     }
 
-    private ListNode split(ListNode head, int size) {
-        while (head != null && --size > 0)
-            head = head.next;
+    public ListNode merge(ListNode a, ListNode b) {
+        ListNode dummy = new ListNode(0);
+        ListNode temp = dummy;
 
-        if (head == null)
-            return null;
-
-        ListNode next = head.next;
-        head.next = null;
-        return next;
-    }
-
-    private ListNode merge(ListNode a, ListNode b, ListNode tail) {
         while (a != null && b != null) {
             if (a.val <= b.val) {
-                tail.next = a;
+                temp.next = a;
                 a = a.next;
             } else {
-                tail.next = b;
+                temp.next = b;
                 b = b.next;
             }
-            tail = tail.next;
+            temp = temp.next;
         }
 
-        tail.next = (a != null) ? a : b;
+        if (a != null)
+            temp.next = a;
+        else
+            temp.next = b;
 
-        while (tail.next != null)
-            tail = tail.next;
-
-        return tail;
+        return dummy.next;
     }
 }
