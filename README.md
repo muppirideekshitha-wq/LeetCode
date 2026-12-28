@@ -65,4 +65,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0901-online-stock-span) |
+## Math
+|  |
+| ------- |
+| [0738-monotone-increasing-digits](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0738-monotone-increasing-digits) |
+## Greedy
+|  |
+| ------- |
+| [0738-monotone-increasing-digits](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0738-monotone-increasing-digits) |
 <!---LeetCode Topics End-->
