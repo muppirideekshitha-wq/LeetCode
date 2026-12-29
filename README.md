@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0007-reverse-integer) |
 | [0738-monotone-increasing-digits](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0738-monotone-increasing-digits) |
 ## Greedy
 |  |
