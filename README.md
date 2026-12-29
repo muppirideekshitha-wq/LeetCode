@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0007-reverse-integer) |
+| [0029-divide-two-integers](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0029-divide-two-integers) |
 | [0738-monotone-increasing-digits](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0738-monotone-increasing-digits) |
 ## Greedy
 |  |
@@ -96,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
