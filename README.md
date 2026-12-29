@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0997-find-the-town-judge](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0997-find-the-town-judge) |
@@ -101,4 +102,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0029-divide-two-integers) |
+## Backtracking
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
