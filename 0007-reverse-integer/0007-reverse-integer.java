@@ -4,17 +4,14 @@ class Solution {
 
         while (x != 0) {
             int a = x % 10;
+            int next = rev * 10 + a;
+
+            if ((next - a) / 10 != rev) {
+                return 0;
+            }
+
+            rev = next;
             x /= 10;
-
-            if (rev > Integer.MAX_VALUE / 10 || (rev == Integer.MAX_VALUE / 10 && a > 7)) {
-                return 0;
-            }
-
-            if (rev < Integer.MIN_VALUE / 10 || (rev == Integer.MIN_VALUE / 10 && a < -8)) {
-                return 0;
-            }
-
-            rev = rev * 10 + a;
         }
 
         return rev;
