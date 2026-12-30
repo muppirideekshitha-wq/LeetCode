@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0319-bulb-switcher) |
 | [0738-monotone-increasing-digits](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0738-monotone-increasing-digits) |
 ## Greedy
 |  |
@@ -136,4 +137,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0069-sqrtx) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
