@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0997-find-the-town-judge](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0997-find-the-town-judge) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0997-find-the-town-judge](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0997-find-the-town-judge) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Graph Theory
 |  |
 | ------- |
@@ -110,4 +112,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0051-n-queens) |
+## String
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
