@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0069-sqrtx) |
 | [0319-bulb-switcher](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0319-bulb-switcher) |
 | [0738-monotone-increasing-digits](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0738-monotone-increasing-digits) |
+| [3894-traffic-signal-color](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -141,4 +143,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0319-bulb-switcher) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
