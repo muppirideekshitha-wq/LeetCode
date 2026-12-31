@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0908-smallest-range-i](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0908-smallest-range-i) |
 | [0997-find-the-town-judge](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0997-find-the-town-judge) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Graph Theory
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0069-sqrtx) |
 | [0319-bulb-switcher](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0319-bulb-switcher) |
 | [0738-monotone-increasing-digits](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0738-monotone-increasing-digits) |
+| [0908-smallest-range-i](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0908-smallest-range-i) |
 | [2413-smallest-even-multiple](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2413-smallest-even-multiple) |
 | [3894-traffic-signal-color](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Greedy
