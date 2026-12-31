@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0148-sort-list](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 ## Sorting
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0041-first-missing-positive](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0041-first-missing-positive) |
 | [0051-n-queens](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0075-sort-colors) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0069-sqrtx) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Newton's Method
