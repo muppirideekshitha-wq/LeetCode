@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1834-single-threaded-cpu](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1834-single-threaded-cpu) |
 ## Merge Sort
 |  |
 | ------- |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0908-smallest-range-i](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0908-smallest-range-i) |
 | [0997-find-the-town-judge](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0997-find-the-town-judge) |
+| [1834-single-threaded-cpu](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1834-single-threaded-cpu) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Graph Theory
 |  |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1834-single-threaded-cpu](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1834-single-threaded-cpu) |
 ## Quickselect
 |  |
 | ------- |
