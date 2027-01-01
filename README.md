@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0217-contains-duplicate](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0217-contains-duplicate) |
 | [0997-find-the-town-judge](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0997-find-the-town-judge) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0217-contains-duplicate) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1834-single-threaded-cpu](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1834-single-threaded-cpu) |
 ## Merge Sort
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0217-contains-duplicate) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0908-smallest-range-i](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0908-smallest-range-i) |
 | [0997-find-the-town-judge](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0997-find-the-town-judge) |
