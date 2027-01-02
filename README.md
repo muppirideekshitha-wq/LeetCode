@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0242-valid-anagram) |
 | [0997-find-the-town-judge](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0997-find-the-town-judge) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0242-valid-anagram) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1834-single-threaded-cpu](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1834-single-threaded-cpu) |
 ## Merge Sort
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0242-valid-anagram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Counting
