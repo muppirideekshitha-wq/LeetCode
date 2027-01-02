@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0242-valid-anagram) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1834-single-threaded-cpu](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1834-single-threaded-cpu) |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 ## Merge Sort
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0155-min-stack) |
 | [0901-online-stock-span](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0901-online-stock-span) |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 ## Design
 |  |
 | ------- |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0908-smallest-range-i](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0908-smallest-range-i) |
 | [0997-find-the-town-judge](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1834-single-threaded-cpu](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1834-single-threaded-cpu) |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Graph Theory
 |  |
@@ -87,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0901-online-stock-span) |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 ## Data Stream
 |  |
 | ------- |
@@ -107,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0738-monotone-increasing-digits](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/0738-monotone-increasing-digits) |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/muppirideekshitha-wq/LeetCode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 ## Quicksort
 |  |
 | ------- |
